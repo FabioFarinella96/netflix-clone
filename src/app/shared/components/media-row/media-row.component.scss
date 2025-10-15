@@ -1,0 +1,21 @@
+.media-row {
+  padding: 0 4%;
+  margin-bottom: 3rem;
+}
+
+.row-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #e5e5e5;
+}
+
+::ng-deep .carousel-gap .p-carousel-item {
+  padding: 0 6px;
+}
+
+@media (max-width: 768px) {
+  .row-title {
+    font-size: 1.2rem;
+  }
+}

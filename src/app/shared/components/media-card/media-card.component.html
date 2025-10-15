@@ -1,0 +1,27 @@
+<div class="media-card" [routerLink]="['/' + type, id]">
+  <div class="card-image">
+    <img [src]="image" [alt]="title" loading="lazy" />
+    <div class="card-overlay">
+      <div class="play-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="card-info">
+    <h3 class="card-title">{{ title }}</h3>
+    @if (score) {
+      <div class="card-meta">
+        <span class="score">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="gold">
+            <path
+              d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+              />
+            </svg>
+            {{ score }}
+          </span>
+        </div>
+      }
+    </div>
+  </div>

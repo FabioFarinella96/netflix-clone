@@ -1,0 +1,21 @@
+<div class="media-row" [id]="type">
+  <h2 class="row-title">{{ title }}</h2>
+  <p-carousel
+    [value]="items"
+    [numVisible]="7"
+    [numScroll]="7"
+    [responsiveOptions]="responsiveOptions()"
+    [showIndicators]="false"
+    contentClass="carousel-gap"
+  >
+    <ng-template let-item #item>
+      <app-media-card
+        [id]="item.mal_id"
+        [title]="item.title"
+        [image]="item.images.jpg.large_image_url || item.images.jpg.image_url"
+        [score]="item.score"
+        [type]="type"
+      ></app-media-card>
+    </ng-template>
+  </p-carousel>
+</div>

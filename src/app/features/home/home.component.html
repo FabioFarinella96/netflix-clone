@@ -1,0 +1,25 @@
+<app-navbar></app-navbar>
+
+@if(!loading()) {
+<div class="home-container">
+  @if(heroAnime()) {
+  <app-hero
+    [title]="heroAnime()?.title"
+    [synopsis]="heroAnime()?.synopsis"
+    [backgroundImage]="heroAnime()?.images?.jpg?.large_image_url"
+    [animeId]="heroAnime()?.mal_id"
+  ></app-hero>
+  }
+
+  <div class="content-rows">
+    <app-media-row title="Anime Popolari" [items]="topAnime()" type="anime"></app-media-row>
+
+    <app-media-row title="Manga Popolari" [items]="topManga()" type="manga"></app-media-row>
+  </div>
+</div>
+} @if(loading()) {
+<div class="loading-container">
+  <div class="spinner"></div>
+  <p>Caricamento...</p>
+</div>
+}
